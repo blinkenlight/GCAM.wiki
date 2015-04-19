@@ -1,5 +1,7 @@
 ## Welcome to the GCAM Special Edition wiki!
 
+![GCAM Special Edition running on Windows XP](https://raw.githubusercontent.com/wiki/blinkenlight/GCAM/images/gcam-se-1.png)
+
 GCAM SE is a free (GPL3 licensed) 2.5D CAD/CAM software for Linux and Windows intended to define simple tasks and generate G-code for a 3-axis CNC mill. The "2.5D" part simply means that rather that working freely in full 3D, GCAM is meant to work with horizontal 2D features like points, lines, curves and contours that are then extruded in the third dimension along a separately defined extrusion profile (at its simplest, just a vertical line from the material surface down to the desired milling depth); this mirrors the inherent limitation of 3-axis mills to normally only being able to access their workpiece vertically straight down with the tool bit. Even so, creative use of the extrusion profile and features like raster-based image milling can yield parts that push the limits of classic 2.5D design.
 
 ## Notable features

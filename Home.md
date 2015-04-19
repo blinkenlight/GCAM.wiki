@@ -20,7 +20,7 @@ GCAM SE is a free (GPL3 licensed) 2.5D CAD/CAM software for Linux and Windows in
 ## Basic workflow
 
 The graphic interface consist of three major elements:
-- the [main 3D view](#the-3D-view) that shows either all features as outlines or the 3D rendering of the resulting workpiece
+- the [main 3D view](#the-3d-view) that shows either all features as outlines or the 3D rendering of the resulting workpiece
 - a list of all the elements contained in the project, as a hierarchic tree of "blocks" below the main 3D view
 - a panel on the left that displays the defining parameters of the element selected in the list of "blocks"
 

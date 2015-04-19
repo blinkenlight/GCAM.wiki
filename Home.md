@@ -20,7 +20,7 @@ GCAM SE is a free (GPL3 licensed) 2.5D CAD/CAM software for Linux and Windows in
 ## Basic workflow
 
 The graphic interface consist of three major elements:
-- the [main 3D view](#The3Dview) that shows either all features as outlines or the 3D rendering of the resulting workpiece
+- the [main 3D view](#the-3D-view) that shows either all features as outlines or the 3D rendering of the resulting workpiece
 - a list of all the elements contained in the project, as a hierarchic tree of "blocks" below the main 3D view
 - a panel on the left that displays the defining parameters of the element selected in the list of "blocks"
 
@@ -46,7 +46,7 @@ After the sketch containing our curves / outlines looks just the way we want, we
 
 Finally, when the project is complete, it's time to save it (come to think of it, you should have saved it long ago...) - our choices here (beyond choosing an appropriate file name) are either using the traditional GCAM extension ".gcam" which will save in the original binary format or the new GCAM SE extension ".gcamx" which will automatically save in a new, XML-based, human readable format. Currently the two should be fully interchangeable - ie. a project saved as ".gcamx" could still be saved again as ".gcam" and be readable even by the older GCAM versions.
 
-## <a name="The3Dview"></a>The 3D view
+## The 3D view
 
 The 3D view normally displays all features of the current project as outlines, and can be panned (holding the left mouse button), zoomed (with the scroll wheel or holding the right mouse button) and rotated (with the middle mouse button) in 3D. The view can always be restored to one of the primary axes (ie. "Top", "Left", "Front" etc.) using the "View" menu, where we can also choose between "orthographic" and "perspective" view modes - the basic difference being that the first displays all parallel lines as parallels while the second does not, but it's much simpler to just see the difference for yourself.
 

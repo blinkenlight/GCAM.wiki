@@ -7,7 +7,7 @@ GCAM SE is a free (GPL3 licensed) 2.5D CAD/CAM software for Linux and Windows in
 ## Notable features
 
 - Define open curves or closed contours to be milled along / around or "pocketed" inside
-- Automatic ordering of out-of sequence segments in otherwise continuous contours
+- Automatic ordering of out-of-sequence segments in otherwise continuous contours
 - Automatic detection and prominent marking of points of discontinuity
 - Define patterns of holes or arbitrary points where holes are to be drilled
 - Define raster-based height maps to be milled starting from an image
